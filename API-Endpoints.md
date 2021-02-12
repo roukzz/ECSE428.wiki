@@ -43,7 +43,7 @@ You need an authentication token for all of these
 | ------------ | ------------- |
 | URL extension | /api/student/deleteStudentTask |
 | URL Parameters | - |
-| Data Parameters | title, username | 
+| Data Parameters | taskId, username | 
 
 
 
