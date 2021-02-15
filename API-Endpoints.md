@@ -1,3 +1,5 @@
+Accurate as of 02/14/2021 -7:45 pm
+
 | Method | POST register |
 | ------------ | ------------- |
 | URL extension | /api/authentication/register |
@@ -12,7 +14,7 @@
 
 You need an authentication token for all of these
 
-| Method | GET get a student by username |
+| Method | POST get a student by username |
 | ------------ | ------------- |
 | URL extension | /api/student/getStudentByUsername |
 | URL Parameters | - |
@@ -26,7 +28,7 @@ You need an authentication token for all of these
 | Data Parameters | username, title, description | 
 
 
-| Method | PUT update existing student task |
+| Method | POST update existing student task |
 | ------------ | ------------- |
 | URL extension | /api/student/updateStudentTask |
 | URL Parameters | - |
@@ -39,7 +41,7 @@ You need an authentication token for all of these
 | Data Parameters | username | 
 
 
-| Method | DELETE delete task of an existing student |
+| Method | POST delete task of an existing student |
 | ------------ | ------------- |
 | URL extension | /api/student/deleteStudentTask |
 | URL Parameters | - |
