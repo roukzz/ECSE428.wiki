@@ -6,22 +6,22 @@ The class will be returned
 A class getter/update/delete will be created, as will a class to add/update/delete timeslots to classes. These timeslots are also linked to Tasks, (a Task has an array of timeslots - No recurrence library will be used though).
 Example (From addNewClass.test.js) 
 
-const res = await request(app)
-      .post("/api/class/addNewClass")
-      .send({
-        username: "student",
-        title: "ECSE 428",
-        description: "Software Engineering Practice",
-        startTime: new Date(Date.UTC(2021, 3, 1, 14, 30, 0)),
-        endTime: new Date(Date.UTC(2021, 5, 7, 20, 0, 0)),
-        location: "Montreal",
-        timeslots: [
-          {
-            startTime: new Date(Date.UTC(2012, 1, 1, 10, 30)),
-            endTime: new Date(Date.UTC(2012, 1, 1, 14, 30)),
-          },
-        ],
-      })
-      .set("auth-token", authToken);
+``const res = await request(app)``
+      ``.post("/api/class/addNewClass")``
+      ``.send({``
+        ``username: "student",``
+        ``title: "ECSE 428",``
+        ``description: "Software Engineering Practice",``
+        ``startTime: new Date(Date.UTC(2021, 3, 1, 14, 30, 0)),``
+        ``endTime: new Date(Date.UTC(2021, 5, 7, 20, 0, 0)),``
+        ``location: "Montreal",``
+        ``timeslots: [``
+          ``{``
+            ``startTime: new Date(Date.UTC(2012, 1, 1, 10, 30)),``
+            ``endTime: new Date(Date.UTC(2012, 1, 1, 14, 30)),``
+          ``},``
+        ``],``
+      ``})``
+      ``.set("auth-token", authToken);``
 
 This will create around 10 timeslots
