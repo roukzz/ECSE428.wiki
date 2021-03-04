@@ -1,5 +1,17 @@
 Accurate as of 02/14/2021 -7:45 pm
 
+| Method | POST addNewClass |
+| ------------ | ------------- |
+| URL extension | /api/class/addNewClass|
+| URL Parameters | - |
+| Data Parameters | username, title,description, startTime (It's a Date), endTime (It's a Date), location, timeslots[{startTime,endTime}(Both are UTC Dates)] |
+
+| Method | POST register |
+| ------------ | ------------- |
+| URL extension | /api/class/updateClass |
+| URL Parameters | - |
+| Data Parameters | username, title, description, startTime (It's a Date), endTime (It's a Date), location |
+
 | Method | POST register |
 | ------------ | ------------- |
 | URL extension | /api/authentication/register |
