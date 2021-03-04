@@ -6,11 +6,12 @@ Accurate as of 02/14/2021 -7:45 pm
 | URL Parameters | - |
 | Data Parameters | username, title,description, startTime (It's a Date), endTime (It's a Date), location, timeslots[{startTime,endTime}(Both are UTC Dates)] |
 
-| Method | POST register |
+| Method | POST Update Class|
 | ------------ | ------------- |
 | URL extension | /api/class/updateClass |
 | URL Parameters | - |
 | Data Parameters | username, title, description, startTime (It's a Date), endTime (It's a Date), location |
+| Note| To update a timeslot of a class, please refer to the updateTimeSlot method (To be implemented soon)|
 
 | Method | POST register |
 | ------------ | ------------- |
