@@ -5,6 +5,7 @@ Accurate as of 03/03/2021
 | URL extension | /api/class/addNewClass|
 | URL Parameters | - |
 | Data Parameters | username, title,description, startTime (It's a Date), endTime (It's a Date), location, timeslots[{startTime,endTime}(Both are UTC Dates)] |
+| Note| For more information, refer to the [wiki page](https://github.com/roukzz/ECSE428/wiki/Class-API)
 
 | Method | POST Update Class|
 | ------------ | ------------- |
