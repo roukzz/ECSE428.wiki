@@ -11,8 +11,15 @@ Accurate as of 03/03/2021
 | ------------ | ------------- |
 | URL extension | /api/class/updateClass |
 | URL Parameters | - |
-| Data Parameters | username, title, description, startTime (It's a Date), endTime (It's a Date), location |
-| Note| To update a timeslot of a class, please refer to the updateTimeSlot method (To be implemented soon)|
+| Data Parameters | username, title, description, startTime (It's a Date), endTime (It's a Date), location,classID |
+| Note| To update a timeslot of a class, please refer to the updateTimeSlot method |
+
+| Method | POST DeleteClass|
+| ------------ | ------------- |
+| URL extension | /api/class/deleteClass |
+| URL Parameters | - |
+| Data Parameters | username, classID |
+| Note| To update a timeslot of a class, please refer to the updateTimeSlot method |
 
 | Method | POST register |
 | ------------ | ------------- |
