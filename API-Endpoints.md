@@ -67,6 +67,12 @@ You need an authentication token for all of these
 | URL Parameters | - |
 | Data Parameters | username, classID, timeSID, description, location, startTime, endTime |
 
+| Method | POST delete time Slot of a Class |
+| ------------ | ------------- |
+| URL extension | /api/class/deleteTimeSlotClass|
+| URL Parameters | - |
+| Data Parameters | username, classID, timeSID |
+
 
 
 
