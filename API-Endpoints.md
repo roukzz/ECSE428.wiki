@@ -91,6 +91,12 @@ You need an authentication token for all of these
 | URL Parameters | - |
 | Data Parameters | username, taskID, timeSID, description, location, startTime, endTime |
 
+| Method | POST delete time Slot of a Task |
+| ------------ | ------------- |
+| URL extension | /api/student/deleteTimeSlotTask|
+| URL Parameters | - |
+| Data Parameters | username, taskID, timeSID |
+
 
 
 
