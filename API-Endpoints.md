@@ -85,6 +85,12 @@ You need an authentication token for all of these
 | URL Parameters | - |
 | Data Parameters | username, taskID | 
 
+| Method | POST update time Slot of a Task|
+| ------------ | ------------- |
+| URL extension | /api/student/updateTimeSlotTask|
+| URL Parameters | - |
+| Data Parameters | username, taskID, timeSID, description, location, startTime, endTime |
+
 
 
 
