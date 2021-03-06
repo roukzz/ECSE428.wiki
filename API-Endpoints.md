@@ -61,6 +61,12 @@ You need an authentication token for all of these
 | URL Parameters | - |
 | Data Parameters | taskId, username | 
 
+| Method | POST update time Slot of a Class |
+| ------------ | ------------- |
+| URL extension | /api/class/updateTimeSlotClass|
+| URL Parameters | - |
+| Data Parameters | username, classID, timeSID |
+
 
 
 
