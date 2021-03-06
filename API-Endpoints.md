@@ -1,4 +1,4 @@
-Accurate as of 03/03/2021
+Accurate as of 03/06/2021
 
 | Method | POST addNewClass |
 | ------------ | ------------- |
