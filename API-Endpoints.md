@@ -73,6 +73,20 @@ You need an authentication token for all of these
 | URL Parameters | - |
 | Data Parameters | username, classID, timeSID |
 
+| Method | POST add time Slot of a Task|
+| ------------ | ------------- |
+| URL extension | /api/student/addTimeslotToTask|
+| URL Parameters | - |
+| Data Parameters | username, taskID, timeslot {description, location, startTime, endTime} |
+
+| Method | GET get time slots of existing task |
+| ------------ | ------------- |
+| URL extension | /api/student/getTaskTimeslots|
+| URL Parameters | - |
+| Data Parameters | username, taskID | 
+
+
+
 
 
 
