@@ -65,7 +65,7 @@ You need an authentication token for all of these
 | ------------ | ------------- |
 | URL extension | /api/class/updateTimeSlotClass|
 | URL Parameters | - |
-| Data Parameters | username, classID, timeSID |
+| Data Parameters | username, classID, timeSID, description, location, startTime, endTime |
 
 
 
