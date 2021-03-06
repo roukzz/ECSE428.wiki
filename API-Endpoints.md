@@ -7,19 +7,23 @@ Accurate as of 03/06/2021
 | Data Parameters | username, title,description, startTime (It's a Date), endTime (It's a Date), location, timeslots[{startTime,endTime}(Both are UTC Dates)] |
 | Note| For more information, refer to the [wiki page](https://github.com/roukzz/ECSE428/wiki/Class-API)
 
+| Method | POST addPeriodToClass |
+| ------------ | ------------- |
+| URL extension | /api/class/addPeriodToClass|
+| URL Parameters | - |
+| Data Parameters | username, classID, startTime(OfPeriod),endTime(OfPeriod) (Both are UTC Dates)] |
+
 | Method | POST Update Class|
 | ------------ | ------------- |
 | URL extension | /api/class/updateClass |
 | URL Parameters | - |
 | Data Parameters | username, title, description, startTime (It's a Date), endTime (It's a Date), location,classID |
-| Note| To update a timeslot of a class, please refer to the updateTimeSlot method |
 
 | Method | POST DeleteClass|
 | ------------ | ------------- |
 | URL extension | /api/class/deleteClass |
 | URL Parameters | - |
 | Data Parameters | username, classID |
-| Note| To update a timeslot of a class, please refer to the updateTimeSlot method |
 
 | Method | POST register |
 | ------------ | ------------- |
