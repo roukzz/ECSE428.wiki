@@ -6,6 +6,7 @@ Accurate as of 03/22/2021
 | URL extension | /api/event/createNewEvent|
 | URL Parameters | - |
 | Data Parameters | title, description, startTime,endTime (Both are UTC Dates),location,creatorID |
+|Note| Titles need to be unique from other events created by the same person, and the time cannot overlap with other events created by the same person|
 
 
 | Method | POST getAllEvents (returns a list of all events)|
