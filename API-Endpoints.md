@@ -1,4 +1,18 @@
-Accurate as of 03/06/2021
+Accurate as of 03/22/2021
+
+
+| Method | POST createNewEvent |
+| ------------ | ------------- |
+| URL extension | /api/event/createNewEvent|
+| URL Parameters | - |
+| Data Parameters | title, description, startTime,endTime (Both are UTC Dates),location,creatorID |
+
+
+| Method | POST getAllEvents (returns a list of all events)|
+| ------------ | ------------- |
+| URL extension | /api/event/getAllEvents|
+| URL Parameters | - |
+| Data Parameters | -|
 
 | Method | POST addNewClass |
 | ------------ | ------------- |
