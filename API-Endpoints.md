@@ -15,6 +15,12 @@ Accurate as of 03/22/2021
 | URL Parameters | - |
 | Data Parameters | -|
 
+| Method | POST getStudentEvents (returns a list of all events created by a specific student)|
+| ------------ | ------------- |
+| URL extension | /api/event/getStudentEvents|
+| URL Parameters | - |
+| Data Parameters | creatorID|
+
 | Method | POST addNewClass |
 | ------------ | ------------- |
 | URL extension | /api/class/addNewClass|
