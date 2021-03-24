@@ -6,6 +6,12 @@ Accurate as of 03/22/2021
 | URL Parameters | - |
 | Data Parameters | eventID,attendeeID|
 
+| Method | POST getAttendedEvents (join event as participant)|
+| ------------ | ------------- |
+| URL extension | /api/event/getAttendedEvents|
+| URL Parameters | - |
+| Data Parameters | attendeeID|
+
 | Method | POST createNewEvent |
 | ------------ | ------------- |
 | URL extension | /api/event/createNewEvent|
