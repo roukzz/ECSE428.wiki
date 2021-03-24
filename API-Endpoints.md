@@ -1,5 +1,10 @@
 Accurate as of 03/22/2021
 
+| Method | POST joinEvent (join event as participant)|
+| ------------ | ------------- |
+| URL extension | /api/event/joinEvent|
+| URL Parameters | - |
+| Data Parameters | eventID,attendeeID|
 
 | Method | POST createNewEvent |
 | ------------ | ------------- |
