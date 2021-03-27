@@ -1,5 +1,11 @@
 Accurate as of 03/22/2021
 
+| Method | POST unjoinEvent |
+| ------------ | ------------- |
+| URL extension | /api/event/unjoinEvent|
+| URL Parameters | - |
+| Data Parameters | eventID, attendeeID|
+
 | Method | POST joinEvent (join event as participant)|
 | ------------ | ------------- |
 | URL extension | /api/event/joinEvent|
