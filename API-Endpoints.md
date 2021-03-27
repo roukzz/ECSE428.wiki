@@ -20,6 +20,19 @@ Accurate as of 03/22/2021
 |Note| Titles need to be unique from other events created by the same person, and the time cannot overlap with other events created by the same person|
 
 
+| Method | POST update Event|
+| ------------ | ------------- |
+| URL extension | /api/event/updateEvent|
+| URL Parameters | - |
+| Data Parameters | eventID, description, title, description, location, startTime, endTime |
+
+| Method | POST delete Event|
+| ------------ | ------------- |
+| URL extension | /api/event/updateEvent|
+| URL Parameters | - |
+| Data Parameters | eventID |
+
+
 | Method | POST getAllEvents (returns a list of all events)|
 | ------------ | ------------- |
 | URL extension | /api/event/getAllEvents|
