@@ -24,7 +24,7 @@ Accurate as of 03/22/2021
 | ------------ | ------------- |
 | URL extension | /api/event/updateEvent|
 | URL Parameters | - |
-| Data Parameters | eventID, description, title, description, location, startTime, endTime |
+| Data Parameters | eventID, description, title, location, startTime, endTime |
 
 | Method | POST delete Event|
 | ------------ | ------------- |
