@@ -28,7 +28,7 @@ Accurate as of 03/22/2021
 
 | Method | POST delete Event|
 | ------------ | ------------- |
-| URL extension | /api/event/updateEvent|
+| URL extension | /api/event/deleteEvent|
 | URL Parameters | - |
 | Data Parameters | eventID |
 
